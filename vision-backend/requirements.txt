@@ -1,0 +1,5 @@
+opencv-python==4.9.0.80
+numpy==1.24.3
+flask-socketio==5.3.4
+python-socketio==5.10.0
+simple-websocket==1.0.0
